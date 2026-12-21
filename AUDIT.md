@@ -8,17 +8,22 @@ Run: Chrome 1440x900 and 390x844 (touch) against a local server, software GL (sw
 - Repo total about 69 MB: `play/` 19 MB (a separate copy of the game, partly duplicating `world`), `video/` 6.3 MB, `img/` 0.2 MB.
 - 30 inline base64 blobs over 20 KB.
 
-## Console and network (Act 1 only, both viewports)
-- Console errors: **0** on desktop and mobile.
+## Console and network (Act 1, Act 2 and all six earring pages, both viewports)
+- Console errors: **0** on desktop and mobile across all 68 shots per viewport.
 - Warnings: `THREE.WARNING: Multiple instances of Three.js being imported` (the shell loads three r128 and the earring FX load r187; wasteful and a risk for WebGL state); GPU stall due to ReadPixels (software GL artefact, also worth checking on a real GPU).
 - Failed requests: none.
 - Load: desktop 2.4 s, mobile 0.8 s to `load` locally (production over the network will be much slower for a 14.75 MB file).
 
-## Frame rate (software GL, 1 s samples at 41 scroll positions)
-- Desktop: min 10, mean 16 fps. Lowest at the TV (Channel 1970, 10 to 12 fps), highest 20 at the tree and train. Not trustworthy as an absolute; useful as a relative guide: the TV scene and the synthwave backdrop are the heaviest.
-- Mobile: min 37, mean 49 fps, but all samples are chapter 1 (see gaps).
+## Frame rate (software GL, 1 s samples; min / average)
+| Phase | Desktop | Mobile |
+|---|---|---|
+| Act 1 (heartbeat story, TV) | 9 / 16 | 24 / 51 |
+| Act 2 (drawing board to earrings) | 49 / 60 | 60 / 61 |
+| Earring sub-pages | 15 / 31 | 38 / 48 |
+Software rendering, so pessimistic. Relative picture: Act 1 on desktop (full-width synthwave backdrop, three.js, TV scene) is the heaviest part; Act 2 is light. Re-measure on a real machine.
 
-## Where a scene could crash (read from code, not reproduced)
+## Where a scene could crash (read from code, not reproduced, plus one observed)
+0. **Observed:** on both viewports the "Back to the menu" button was not found on three earring sub-pages (Meeting room transformation, Company avatars, Future Role Accelerator), so the driver fell back to Escape. They may use a differently worded button, or have no way back besides a keyboard key. Check by hand; if there is no visible way back it breaks the "never crash" rule.
 1. Company avatar sequence: depends on `window.__blob('flip')` and on the iframe pack loading; there is a 14 s safety net into the battle but a failed `a3Open` only falls back to `avReset()`. If the pack fails to inflate there is no visible "End of tape" message.
 2. All sub-pages are inflated at runtime with an embedded `tiny-inflate`. A decode failure leaves an empty iframe; no error boundary or skip is visible in the shell.
 3. Three.js loaded twice (r128 and r187) in the same page.
@@ -48,13 +53,17 @@ Copy rules:
 - `// DRAFT` markers: 1 found in the tape pack, 0 in the shell, svc and fra. Unapproved lines are therefore mostly unmarked; a pass is needed to mark them.
 - Proof points and statistics: **not yet audited**. The regex pass was inconclusive (CSS noise). Next pass should list every number, claim and named person ("Elmi Ali", "Yasin Hayow") against the approved credentials.
 
+## Story notes from playing Act 2
+- Skipping the tape works, but Nixy then says "You skipped the tape before, so I don't know your challenges yet." The earrings are generic, so the personal path is lost. The skip button appears at the TV, so a visitor can bypass the whole tape without seeing it.
+- The earring menu is six earrings with no cost, no consequence and no artefact: it is a menu, not a level.
+
 ## Gaps in this audit
-- Acts 2 and 3 were not played (the driver stops at the TV).
-- Mobile was not driven properly (touch engine); only chapter 1.
+- The tape itself (about 8 minutes), the tour and the quest levels were not played.
 - Frame rates are software-rendered.
 - No sound, no real phone.
 
 ## Baseline tooling (added on this branch, no site code changed)
-- `npm run qa`: 41 steps at each viewport, JPEG per step in `qa/shots/`, `qa/report.json`; exits non-zero on console errors.
+- `npm run qa`: plays Act 1, skips the tape, plays Act 2 and opens all six earring pages at both viewports (touch swipes handled through the site's own scroll engine on mobile); 68 JPEGs per viewport in `qa/shots/`, `qa/report.json`, contact sheets; exits non-zero on console errors.
+- `npm run dialogue` (`tools/extract-dialogue.mjs`): rebuilds `docs/DIALOGUE.md`.
 - `npm run film`: stepped scroll, frames stitched to `qa/film/baseline.mp4` (FILM_SECS=40 used).
 - `npm run export`: reports `index.html` size vs the 16 MB budget and per-pack sizes.

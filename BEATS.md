@@ -1,6 +1,6 @@
 # BEATS.md: the homepage as it is on `main` (baseline for Prompt 1)
 
-Scope and honesty note. Source: `index.html` (15.47 MB) and the 15 packed sub-pages inside it, unpacked and read for structure. Act 1 below was **played through and screenshotted** (qa/sheet-desktop.jpg). Acts 2 and 3 were **read from code only**; they sit behind the tape and a visitor choice, and the baseline QA run did not reach them. Every line of dialogue is NOT yet extracted: that is the first job of the next pass (see "Not yet extracted"). Nothing here has been changed in the code.
+Scope and honesty note. Source: `index.html` (15.47 MB) and the 15 packed sub-pages inside it. Updated after the second pass: **Act 1, Act 2 (via "Skip tape"), and all six earring sub-pages were played and screenshotted at desktop and mobile** (`qa/sheet-desktop.jpg`, `qa/sheet-mobile.jpg`; 68 shots each). Still NOT played: the tape itself (the roughly 8-minute "found tape" iframe), the full tour, the quest levels and the battle beyond its first screen. Every line of copy is now extracted to `docs/DIALOGUE.md` (about 3,700 lines, heuristic, some noise). Nothing here has been changed in the code.
 
 Decision (Yasin, 21 Dec): the live file IS v19. This repo's `index.html` is the baseline and the spine. The 17.95 MB file attached in chat is packaged differently (small shell, `window.__B64` payloads) and is kept in `reference/` on his PC only; it is not used here.
 
@@ -37,7 +37,27 @@ Captions are timed in `#caps` (`data-a`/`data-b` seconds). Each has two "echo" s
 - Tour: a canvas track of stations Nixy walks along, one per scroll step, with a breadcrumb and progress bar. Ends on "THAT'S THE TOUR", "You explored: ...", "Every project is shaped around your organisational dreams."
 - Sub-pages launched from the earrings/tour: quest (Potara Quest, levels 1 to 5+ with an `EMBED` mode), svc (Services), viz (Room 3.02 Visualiser), pass (Holographic Access Pass), train (Training Day), battle, fra (Future Role Accelerator), world (Nixy's World game).
 
-## Not yet extracted (do first in the next pass)
-1. Every dialogue string from the tape, quest, svc, fra, train and world packs into one list with its trigger.
-2. Playing Act 2 and 3 end to end (the QA driver stops at the TV; it needs to press "Start the tape" and pick a challenge).
-3. Mobile: the touch scroll engine does not respond to `window.scrollTo`, so the mobile screenshots are all chapter 1. The driver needs synthetic touch swipes.
+## Played in the second pass (what the screenshots show)
+Skipping the tape (button "Skip tape" appears at the TV) jumps to Act 2, in this order:
+1. Typewriter line "Let's go back to the drawing board." then the letters fall and a small "P" appears.
+2. Pixel "POTARA" wordmark builds, then "FUTURE WORKPLACE CONSULTING".
+3. Yasin's founder card ("YASIN, FOUNDER, digital transformation specialist and qualified teacher") and Nixy appears bottom-left with a dialogue box ("Hi! I'm Nixy, Potara's company avatar").
+4. Two baubles, CREATIVE and TECHNOLOGISTS, branch into sub-roles (musicians, graphic designers, filmmakers, actors, cyber security, data scientists, cloud). Nixy: "Potara is a collective of creative technologists", "Our common goal is to build our dream of the future of work."
+5. Pixel city and sunset, a gold-and-pink helix, a hoop, orbit rings ("six threads"), a star.
+6. "Each project is unique to your organisational dreams."
+7. The six earrings hang from a rail: Virtual masks, Meeting room transformation, Client Etiquette Generator, Training & workshops, Company avatars, Future Role Accelerator. A UFO crosses. Because the tape was skipped, Nixy says: "You skipped the tape before, so I don't know your challenges yet." and offers "Rewind the tape". Hint: "Click any earring to see it in action, or rewind the tape and tell me what's hurting."
+
+Earrings (each opens a full-screen sub-page with a "Back to the menu" button):
+- Virtual masks: "THE PROBLEM · THE FACES PROBLEM", a grid of 12 faceless standup participants (named, dated "MON JAN 05 1987", REC timer), "Smile at 9:00."
+- Meeting room transformation: "MEETING ROOM TRANSFER..." panel with a 45:00 timer, a 3D boardroom, "10:00 · NO SIGNAL. Helena is looking at an empty room.", a choice "The wrong cable... No signal. What do you do?" with three options.
+- Client Etiquette Generator: "THE PROBLEM · LEGACY MEETING ROOMS", "The far end can hear you. You cannot hear the far end." / "Please repeat after the tap."
+- Training & workshops: "THE PROBLEM · OUTDATED TRAINING C...".
+- Company avatars: the 7-line Nixy hatch sequence, then the battle: "A wild FOUNDER appeared", a pixel founder on a purple stage, FOUNDER HP bar, Nixy's options box.
+- Future Role Accelerator: opens `fra`, a separate large sub-page (0.83 MB packed).
+
+Timings in the act 2 run (desktop scroll height 154,548 px; mobile 51,720 virtual px, versus 73,224 and 17,825 for Act 1 alone).
+
+## Not yet played or extracted
+1. The tape itself (press "Play the tape"; about 8 minutes of found-tape scenes and the challenge picker). Its copy is in `docs/DIALOGUE.md` under `tape`, but the order and triggers are not mapped.
+2. The tour stations after choosing challenges, the quest levels and the full battle.
+3. Which lines in DIALOGUE.md are visible copy and which are code noise: needs a read-through before it is turned into `data/script.json`.

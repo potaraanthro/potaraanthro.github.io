@@ -5,7 +5,8 @@
   "scripts": {
     "qa": "node tools/qa.mjs",
     "film": "node tools/film.mjs",
-    "export": "node tools/export.mjs"
+    "export": "node tools/export.mjs",
+    "dialogue": "node tools/extract-dialogue.mjs"
   },
   "devDependencies": {
     "playwright-core": "^1.49.0"

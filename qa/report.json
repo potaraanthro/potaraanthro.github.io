@@ -1,271 +1,543 @@
 {
  "root": "/home/claude/potaraanthro.github.io",
- "steps": 40,
+ "steps": 30,
  "runs": [
   {
    "viewport": "desktop",
-   "loadMs": 2406,
-   "scrollHeight": 73224,
+   "loadMs": 1449,
+   "skipped": true,
+   "scrollHeightAct1": 73224,
+   "scrollHeightAct2": 154548,
+   "earrings": [
+    {
+     "i": 0,
+     "name": "Virtual masks: see it in action",
+     "ok": true,
+     "frames": 3,
+     "back": true,
+     "newErrors": 0
+    },
+    {
+     "i": 1,
+     "name": "Meeting room transformation: see it in action",
+     "ok": true,
+     "frames": 3,
+     "back": false,
+     "newErrors": 0
+    },
+    {
+     "i": 2,
+     "name": "Client Etiquette Generator: see it in action",
+     "ok": true,
+     "frames": 3,
+     "back": true,
+     "newErrors": 0
+    },
+    {
+     "i": 3,
+     "name": "Training & workshops: see it in action",
+     "ok": true,
+     "frames": 3,
+     "back": true,
+     "newErrors": 0
+    },
+    {
+     "i": 4,
+     "name": "Company avatars: see it in action",
+     "ok": true,
+     "frames": 2,
+     "back": false,
+     "newErrors": 0
+    },
+    {
+     "i": 5,
+     "name": "Future Role Accelerator: see it in action",
+     "ok": true,
+     "frames": 3,
+     "back": false,
+     "newErrors": 0
+    }
+   ],
+   "notes": [
+    "earrings found: 6"
+   ],
    "errors": [],
    "warnings": [
+    "[.WebGL-0x18b400352e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
     "THREE.WARNING: Multiple instances of Three.js being imported.",
-    "[.WebGL-0x1f0c00376e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
-    "[.WebGL-0x1f0c00376e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+    "[.WebGL-0x18b400352e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
    ],
    "failedRequests": [],
    "rows": [
     {
-     "step": 0,
-     "scrollY": 0,
-     "fps": 16,
-     "label": "CH 01 · The pulse"
+     "n": 0,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 15
     },
     {
-     "step": 1,
-     "scrollY": 1831,
-     "fps": 13,
-     "label": "CH 01 · The pulse"
+     "n": 1,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 14
     },
     {
-     "step": 2,
-     "scrollY": 3661,
-     "fps": 16,
-     "label": "CH 01 · The pulse"
+     "n": 2,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 18
     },
     {
-     "step": 3,
-     "scrollY": 5492,
-     "fps": 18,
-     "label": "CH 01 · The pulse"
+     "n": 3,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 16
     },
     {
-     "step": 4,
-     "scrollY": 7322,
-     "fps": 17,
-     "label": "CH 01 · The pulse"
+     "n": 4,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 15
     },
     {
-     "step": 5,
-     "scrollY": 9153,
-     "fps": 15,
-     "label": "CH 01 · The pulse"
+     "n": 5,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 15
     },
     {
-     "step": 6,
-     "scrollY": 10984,
-     "fps": 18,
-     "label": "CH 01 · The pulse"
+     "n": 6,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 18
     },
     {
-     "step": 7,
-     "scrollY": 12814,
-     "fps": 15,
-     "label": "CH 01 · The pulse"
+     "n": 7,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 19
     },
     {
-     "step": 8,
-     "scrollY": 14645,
-     "fps": 18,
-     "label": "CH 01 · The pulse"
+     "n": 8,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 16
     },
     {
-     "step": 9,
-     "scrollY": 16475,
-     "fps": 17,
-     "label": "CH 01 · The pulse"
+     "n": 9,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 16
     },
     {
-     "step": 10,
-     "scrollY": 18306,
-     "fps": 17,
-     "label": "CH 01 · The pulse"
+     "n": 10,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 16
     },
     {
-     "step": 11,
-     "scrollY": 20137,
-     "fps": 15,
-     "label": "CH 01 · The pulse"
+     "n": 11,
+     "phase": "act1",
+     "label": "CH 02 · By hand",
+     "fps": 20
     },
     {
-     "step": 12,
-     "scrollY": 21967,
-     "fps": 15,
-     "label": "CH 01 · The pulse"
+     "n": 12,
+     "phase": "act1",
+     "label": "CH 02 · By hand",
+     "fps": 17
     },
     {
-     "step": 13,
-     "scrollY": 23798,
-     "fps": 18,
-     "label": "CH 01 · The pulse"
+     "n": 13,
+     "phase": "act1",
+     "label": "CH 02 · By hand",
+     "fps": 16
     },
     {
-     "step": 14,
-     "scrollY": 25628,
-     "fps": 16,
-     "label": "CH 01 · The pulse"
+     "n": 14,
+     "phase": "act1",
+     "label": "CH 03 · The plough",
+     "fps": 14
     },
     {
-     "step": 15,
-     "scrollY": 27459,
-     "fps": 15,
-     "label": "CH 02 · By hand"
+     "n": 15,
+     "phase": "act1",
+     "label": "CH 03 · The plough",
+     "fps": 16
     },
     {
-     "step": 16,
-     "scrollY": 29290,
-     "fps": 18,
-     "label": "CH 02 · By hand"
+     "n": 16,
+     "phase": "act1",
+     "label": "CH 03 · The plough",
+     "fps": 19
     },
     {
-     "step": 17,
-     "scrollY": 31120,
-     "fps": 15,
-     "label": "CH 02 · By hand"
+     "n": 17,
+     "phase": "act1",
+     "label": "CH 04 · The tree",
+     "fps": 14
     },
     {
-     "step": 18,
-     "scrollY": 32951,
-     "fps": 16,
-     "label": "CH 03 · The plough"
+     "n": 18,
+     "phase": "act1",
+     "label": "CH 04 · The tree",
+     "fps": 16
     },
     {
-     "step": 19,
-     "scrollY": 34781,
-     "fps": 15,
-     "label": "CH 03 · The plough"
+     "n": 19,
+     "phase": "act1",
+     "label": "CH 04 · The tree",
+     "fps": 16
     },
     {
-     "step": 20,
-     "scrollY": 36612,
-     "fps": 18,
-     "label": "CH 03 · The plough"
+     "n": 20,
+     "phase": "act1",
+     "label": "CH 04 · The tree",
+     "fps": 18
     },
     {
-     "step": 21,
-     "scrollY": 38443,
-     "fps": 17,
-     "label": "CH 03 · The plough"
+     "n": 21,
+     "phase": "act1",
+     "label": "CH 05 · Innovation, redundancy, evolution",
+     "fps": 18
     },
     {
-     "step": 22,
-     "scrollY": 40273,
-     "fps": 13,
-     "label": "CH 04 · The tree"
+     "n": 22,
+     "phase": "act1",
+     "label": "CH 05 · Innovation, redundancy, evolution",
+     "fps": 19
     },
     {
-     "step": 23,
-     "scrollY": 42104,
-     "fps": 18,
-     "label": "CH 04 · The tree"
+     "n": 23,
+     "phase": "act1",
+     "label": "CH 05 · Innovation, redundancy, evolution",
+     "fps": 16
     },
     {
-     "step": 24,
-     "scrollY": 43934,
-     "fps": 17,
-     "label": "CH 04 · The tree"
+     "n": 24,
+     "phase": "act1",
+     "label": "CH 05 · Innovation, redundancy, evolution",
+     "fps": 18
     },
     {
-     "step": 25,
-     "scrollY": 45765,
-     "fps": 16,
-     "label": "CH 04 · The tree"
+     "n": 25,
+     "phase": "act1",
+     "label": "CH 06 · Today",
+     "fps": 19
     },
     {
-     "step": 26,
-     "scrollY": 47596,
-     "fps": 15,
-     "label": "CH 04 · The tree"
+     "n": 26,
+     "phase": "act1",
+     "label": "CH 06 · Today",
+     "fps": 18
     },
     {
-     "step": 27,
-     "scrollY": 49426,
-     "fps": 16,
-     "label": "CH 05 · Innovation, redundancy, evolution"
+     "n": 27,
+     "phase": "act1",
+     "label": "CH 06 · Today",
+     "fps": 16
     },
     {
-     "step": 28,
-     "scrollY": 51257,
-     "fps": 18,
-     "label": "CH 05 · Innovation, redundancy, evolution"
+     "n": 28,
+     "phase": "act1",
+     "label": "CH 07 · Channel 1970",
+     "fps": 11
     },
     {
-     "step": 29,
-     "scrollY": 53087,
-     "fps": 20,
-     "label": "CH 05 · Innovation, redundancy, evolution"
+     "n": 29,
+     "phase": "act1",
+     "label": "CH 07 · Channel 1970",
+     "fps": 9
     },
     {
-     "step": 30,
-     "scrollY": 54918,
-     "fps": 19,
-     "label": "CH 05 · Innovation, redundancy, evolution"
+     "n": 30,
+     "phase": "act1",
+     "label": "CH 07 · Channel 1970",
+     "fps": 12
     },
     {
-     "step": 31,
-     "scrollY": 56749,
-     "fps": 20,
-     "label": "CH 05 · Innovation, redundancy, evolution"
+     "n": 31,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 32,
-     "scrollY": 58579,
-     "fps": 20,
-     "label": "CH 05 · Innovation, redundancy, evolution"
+     "n": 32,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 33,
-     "scrollY": 60410,
-     "fps": 13,
-     "label": "CH 06 · Today"
+     "n": 33,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 34,
-     "scrollY": 62240,
-     "fps": 19,
-     "label": "CH 06 · Today"
+     "n": 34,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 35,
-     "scrollY": 64071,
-     "fps": 18,
-     "label": "CH 06 · Today"
+     "n": 35,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 36,
-     "scrollY": 65902,
-     "fps": 20,
-     "label": "CH 06 · Today"
+     "n": 36,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 37,
-     "scrollY": 67732,
-     "fps": 11,
-     "label": "CH 07 · Channel 1970"
+     "n": 37,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 38,
-     "scrollY": 69563,
-     "fps": 10,
-     "label": "CH 07 · Channel 1970"
+     "n": 38,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 39,
-     "scrollY": 71393,
-     "fps": 11,
-     "label": "CH 07 · Channel 1970"
+     "n": 39,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 40,
-     "scrollY": 73224,
-     "fps": 12,
-     "label": "CH 07 · Channel 1970"
+     "n": 40,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 41,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 42,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 43,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 44,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 60
+    },
+    {
+     "n": 45,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 46,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 47,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 48,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 49
+    },
+    {
+     "n": 49,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 50,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 51,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 52,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 59
+    },
+    {
+     "n": 53,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 54,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 55,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 56,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 57,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 58,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 59,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 60,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 60
+    },
+    {
+     "n": 61,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 62,
+     "phase": "ear0",
+     "label": "Virtual masks",
+     "fps": 15
+    },
+    {
+     "n": 63,
+     "phase": "ear1",
+     "label": "Meeting room transformation",
+     "fps": 19
+    },
+    {
+     "n": 64,
+     "phase": "ear2",
+     "label": "Client Etiquette Generator",
+     "fps": 15
+    },
+    {
+     "n": 65,
+     "phase": "ear3",
+     "label": "Training & workshops",
+     "fps": 16
+    },
+    {
+     "n": 66,
+     "phase": "ear4",
+     "label": "Company avatars",
+     "fps": 61
+    },
+    {
+     "n": 67,
+     "phase": "ear5",
+     "label": "Future Role Accelerator",
+     "fps": 61
     }
    ]
   },
   {
    "viewport": "mobile",
-   "loadMs": 774,
-   "scrollHeight": 0,
+   "loadMs": 759,
+   "skipped": true,
+   "scrollHeightAct1": 17825.280000000002,
+   "scrollHeightAct2": 51720.32000000001,
+   "earrings": [
+    {
+     "i": 0,
+     "name": "Virtual masks: see it in action",
+     "ok": true,
+     "frames": 3,
+     "back": true,
+     "newErrors": 0
+    },
+    {
+     "i": 1,
+     "name": "Meeting room transformation: see it in action",
+     "ok": true,
+     "frames": 3,
+     "back": false,
+     "newErrors": 0
+    },
+    {
+     "i": 2,
+     "name": "Client Etiquette Generator: see it in action",
+     "ok": true,
+     "frames": 3,
+     "back": true,
+     "newErrors": 0
+    },
+    {
+     "i": 3,
+     "name": "Training & workshops: see it in action",
+     "ok": true,
+     "frames": 3,
+     "back": true,
+     "newErrors": 0
+    },
+    {
+     "i": 4,
+     "name": "Company avatars: see it in action",
+     "ok": true,
+     "frames": 2,
+     "back": false,
+     "newErrors": 0
+    },
+    {
+     "i": 5,
+     "name": "Future Role Accelerator: see it in action",
+     "ok": true,
+     "frames": 3,
+     "back": false,
+     "newErrors": 0
+    }
+   ],
+   "notes": [
+    "earrings found: 6"
+   ],
    "errors": [],
    "warnings": [
     "THREE.WARNING: Multiple instances of Three.js being imported."
@@ -273,250 +545,412 @@
    "failedRequests": [],
    "rows": [
     {
-     "step": 0,
-     "scrollY": 0,
-     "fps": 42,
-     "label": "CH 01 · The pulse"
+     "n": 0,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 24
     },
     {
-     "step": 1,
-     "scrollY": 0,
-     "fps": 37,
-     "label": "CH 01 · The pulse"
+     "n": 1,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 47
     },
     {
-     "step": 2,
-     "scrollY": 0,
-     "fps": 46,
-     "label": "CH 01 · The pulse"
+     "n": 2,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 48
     },
     {
-     "step": 3,
-     "scrollY": 0,
-     "fps": 48,
-     "label": "CH 01 · The pulse"
+     "n": 3,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 50
     },
     {
-     "step": 4,
-     "scrollY": 0,
-     "fps": 49,
-     "label": "CH 01 · The pulse"
+     "n": 4,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 49
     },
     {
-     "step": 5,
-     "scrollY": 0,
-     "fps": 48,
-     "label": "CH 01 · The pulse"
+     "n": 5,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 47
     },
     {
-     "step": 6,
-     "scrollY": 0,
-     "fps": 44,
-     "label": "CH 01 · The pulse"
+     "n": 6,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 54
     },
     {
-     "step": 7,
-     "scrollY": 0,
-     "fps": 55,
-     "label": "CH 01 · The pulse"
+     "n": 7,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 54
     },
     {
-     "step": 8,
-     "scrollY": 0,
-     "fps": 49,
-     "label": "CH 01 · The pulse"
+     "n": 8,
+     "phase": "act1",
+     "label": "CH 01 · The pulse",
+     "fps": 55
     },
     {
-     "step": 9,
-     "scrollY": 0,
-     "fps": 52,
-     "label": "CH 01 · The pulse"
+     "n": 9,
+     "phase": "act1",
+     "label": "CH 02 · By hand",
+     "fps": 53
     },
     {
-     "step": 10,
-     "scrollY": 0,
-     "fps": 48,
-     "label": "CH 01 · The pulse"
+     "n": 10,
+     "phase": "act1",
+     "label": "CH 02 · By hand",
+     "fps": 59
     },
     {
-     "step": 11,
-     "scrollY": 0,
-     "fps": 50,
-     "label": "CH 01 · The pulse"
+     "n": 11,
+     "phase": "act1",
+     "label": "CH 03 · The plough",
+     "fps": 60
     },
     {
-     "step": 12,
-     "scrollY": 0,
-     "fps": 49,
-     "label": "CH 01 · The pulse"
+     "n": 12,
+     "phase": "act1",
+     "label": "CH 03 · The plough",
+     "fps": 61
     },
     {
-     "step": 13,
-     "scrollY": 0,
-     "fps": 52,
-     "label": "CH 01 · The pulse"
+     "n": 13,
+     "phase": "act1",
+     "label": "CH 03 · The plough",
+     "fps": 61
     },
     {
-     "step": 14,
-     "scrollY": 0,
-     "fps": 47,
-     "label": "CH 01 · The pulse"
+     "n": 14,
+     "phase": "act1",
+     "label": "CH 04 · The tree",
+     "fps": 61
     },
     {
-     "step": 15,
-     "scrollY": 0,
-     "fps": 46,
-     "label": "CH 01 · The pulse"
+     "n": 15,
+     "phase": "act1",
+     "label": "CH 04 · The tree",
+     "fps": 60
     },
     {
-     "step": 16,
-     "scrollY": 0,
-     "fps": 58,
-     "label": "CH 01 · The pulse"
+     "n": 16,
+     "phase": "act1",
+     "label": "CH 04 · The tree",
+     "fps": 59
     },
     {
-     "step": 17,
-     "scrollY": 0,
-     "fps": 48,
-     "label": "CH 01 · The pulse"
+     "n": 17,
+     "phase": "act1",
+     "label": "CH 04 · The tree",
+     "fps": 52
     },
     {
-     "step": 18,
-     "scrollY": 0,
-     "fps": 44,
-     "label": "CH 01 · The pulse"
+     "n": 18,
+     "phase": "act1",
+     "label": "CH 05 · Innovation, redundancy, evolution",
+     "fps": 53
     },
     {
-     "step": 19,
-     "scrollY": 0,
-     "fps": 51,
-     "label": "CH 01 · The pulse"
+     "n": 19,
+     "phase": "act1",
+     "label": "CH 05 · Innovation, redundancy, evolution",
+     "fps": 51
     },
     {
-     "step": 20,
-     "scrollY": 0,
-     "fps": 52,
-     "label": "CH 01 · The pulse"
+     "n": 20,
+     "phase": "act1",
+     "label": "CH 05 · Innovation, redundancy, evolution",
+     "fps": 50
     },
     {
-     "step": 21,
-     "scrollY": 0,
-     "fps": 50,
-     "label": "CH 01 · The pulse"
+     "n": 21,
+     "phase": "act1",
+     "label": "CH 05 · Innovation, redundancy, evolution",
+     "fps": 61
     },
     {
-     "step": 22,
-     "scrollY": 0,
-     "fps": 53,
-     "label": "CH 01 · The pulse"
+     "n": 22,
+     "phase": "act1",
+     "label": "CH 05 · Innovation, redundancy, evolution",
+     "fps": 61
     },
     {
-     "step": 23,
-     "scrollY": 0,
-     "fps": 56,
-     "label": "CH 01 · The pulse"
+     "n": 23,
+     "phase": "act1",
+     "label": "CH 06 · Today",
+     "fps": 58
     },
     {
-     "step": 24,
-     "scrollY": 0,
-     "fps": 37,
-     "label": "CH 01 · The pulse"
+     "n": 24,
+     "phase": "act1",
+     "label": "CH 06 · Today",
+     "fps": 57
     },
     {
-     "step": 25,
-     "scrollY": 0,
-     "fps": 51,
-     "label": "CH 01 · The pulse"
+     "n": 25,
+     "phase": "act1",
+     "label": "CH 06 · Today",
+     "fps": 56
     },
     {
-     "step": 26,
-     "scrollY": 0,
-     "fps": 43,
-     "label": "CH 01 · The pulse"
+     "n": 26,
+     "phase": "act1",
+     "label": "CH 07 · Channel 1970",
+     "fps": 51
     },
     {
-     "step": 27,
-     "scrollY": 0,
-     "fps": 47,
-     "label": "CH 01 · The pulse"
+     "n": 27,
+     "phase": "act1",
+     "label": "CH 07 · Channel 1970",
+     "fps": 31
     },
     {
-     "step": 28,
-     "scrollY": 0,
-     "fps": 50,
-     "label": "CH 01 · The pulse"
+     "n": 28,
+     "phase": "act1",
+     "label": "CH 07 · Channel 1970",
+     "fps": 27
     },
     {
-     "step": 29,
-     "scrollY": 0,
-     "fps": 54,
-     "label": "CH 01 · The pulse"
+     "n": 29,
+     "phase": "act1",
+     "label": "CH 07 · Channel 1970",
+     "fps": 29
     },
     {
-     "step": 30,
-     "scrollY": 0,
-     "fps": 50,
-     "label": "CH 01 · The pulse"
+     "n": 30,
+     "phase": "act1",
+     "label": "CH 07 · Channel 1970",
+     "fps": 27
     },
     {
-     "step": 31,
-     "scrollY": 0,
-     "fps": 45,
-     "label": "CH 01 · The pulse"
+     "n": 31,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 60
     },
     {
-     "step": 32,
-     "scrollY": 0,
-     "fps": 56,
-     "label": "CH 01 · The pulse"
+     "n": 32,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 33,
-     "scrollY": 0,
-     "fps": 59,
-     "label": "CH 01 · The pulse"
+     "n": 33,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 34,
-     "scrollY": 0,
-     "fps": 56,
-     "label": "CH 01 · The pulse"
+     "n": 34,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 35,
-     "scrollY": 0,
-     "fps": 56,
-     "label": "CH 01 · The pulse"
+     "n": 35,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 36,
-     "scrollY": 0,
-     "fps": 47,
-     "label": "CH 01 · The pulse"
+     "n": 36,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 37,
-     "scrollY": 0,
-     "fps": 47,
-     "label": "CH 01 · The pulse"
+     "n": 37,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 38,
-     "scrollY": 0,
-     "fps": 54,
-     "label": "CH 01 · The pulse"
+     "n": 38,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 39,
-     "scrollY": 0,
-     "fps": 46,
-     "label": "CH 01 · The pulse"
+     "n": 39,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
     },
     {
-     "step": 40,
-     "scrollY": 0,
-     "fps": 54,
-     "label": "CH 01 · The pulse"
+     "n": 40,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 41,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 42,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 43,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 60
+    },
+    {
+     "n": 44,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 45,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 60
+    },
+    {
+     "n": 46,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 47,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 48,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 49,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 50,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 51,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 60
+    },
+    {
+     "n": 52,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 53,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 54,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 55,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 56,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 60
+    },
+    {
+     "n": 57,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 58,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 59,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 60,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 61,
+     "phase": "act2",
+     "label": "CH 07 · Channel 1970",
+     "fps": 61
+    },
+    {
+     "n": 62,
+     "phase": "ear0",
+     "label": "Virtual masks",
+     "fps": 47
+    },
+    {
+     "n": 63,
+     "phase": "ear1",
+     "label": "Meeting room transformation",
+     "fps": 40
+    },
+    {
+     "n": 64,
+     "phase": "ear2",
+     "label": "Client Etiquette Generator",
+     "fps": 38
+    },
+    {
+     "n": 65,
+     "phase": "ear3",
+     "label": "Training & workshops",
+     "fps": 40
+    },
+    {
+     "n": 66,
+     "phase": "ear4",
+     "label": "Company avatars",
+     "fps": 61
+    },
+    {
+     "n": 67,
+     "phase": "ear5",
+     "label": "Future Role Accelerator",
+     "fps": 61
     }
    ]
   }
