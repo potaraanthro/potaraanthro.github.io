@@ -1,0 +1,13 @@
+{
+  "name": "potara-final-cut",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "qa": "node tools/qa.mjs",
+    "film": "node tools/film.mjs",
+    "export": "node tools/export.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.49.0"
+  }
+}

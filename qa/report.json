@@ -1,0 +1,524 @@
+{
+ "root": "/home/claude/potaraanthro.github.io",
+ "steps": 40,
+ "runs": [
+  {
+   "viewport": "desktop",
+   "loadMs": 2406,
+   "scrollHeight": 73224,
+   "errors": [],
+   "warnings": [
+    "THREE.WARNING: Multiple instances of Three.js being imported.",
+    "[.WebGL-0x1f0c00376e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+    "[.WebGL-0x1f0c00376e00]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)"
+   ],
+   "failedRequests": [],
+   "rows": [
+    {
+     "step": 0,
+     "scrollY": 0,
+     "fps": 16,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 1,
+     "scrollY": 1831,
+     "fps": 13,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 2,
+     "scrollY": 3661,
+     "fps": 16,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 3,
+     "scrollY": 5492,
+     "fps": 18,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 4,
+     "scrollY": 7322,
+     "fps": 17,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 5,
+     "scrollY": 9153,
+     "fps": 15,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 6,
+     "scrollY": 10984,
+     "fps": 18,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 7,
+     "scrollY": 12814,
+     "fps": 15,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 8,
+     "scrollY": 14645,
+     "fps": 18,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 9,
+     "scrollY": 16475,
+     "fps": 17,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 10,
+     "scrollY": 18306,
+     "fps": 17,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 11,
+     "scrollY": 20137,
+     "fps": 15,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 12,
+     "scrollY": 21967,
+     "fps": 15,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 13,
+     "scrollY": 23798,
+     "fps": 18,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 14,
+     "scrollY": 25628,
+     "fps": 16,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 15,
+     "scrollY": 27459,
+     "fps": 15,
+     "label": "CH 02 · By hand"
+    },
+    {
+     "step": 16,
+     "scrollY": 29290,
+     "fps": 18,
+     "label": "CH 02 · By hand"
+    },
+    {
+     "step": 17,
+     "scrollY": 31120,
+     "fps": 15,
+     "label": "CH 02 · By hand"
+    },
+    {
+     "step": 18,
+     "scrollY": 32951,
+     "fps": 16,
+     "label": "CH 03 · The plough"
+    },
+    {
+     "step": 19,
+     "scrollY": 34781,
+     "fps": 15,
+     "label": "CH 03 · The plough"
+    },
+    {
+     "step": 20,
+     "scrollY": 36612,
+     "fps": 18,
+     "label": "CH 03 · The plough"
+    },
+    {
+     "step": 21,
+     "scrollY": 38443,
+     "fps": 17,
+     "label": "CH 03 · The plough"
+    },
+    {
+     "step": 22,
+     "scrollY": 40273,
+     "fps": 13,
+     "label": "CH 04 · The tree"
+    },
+    {
+     "step": 23,
+     "scrollY": 42104,
+     "fps": 18,
+     "label": "CH 04 · The tree"
+    },
+    {
+     "step": 24,
+     "scrollY": 43934,
+     "fps": 17,
+     "label": "CH 04 · The tree"
+    },
+    {
+     "step": 25,
+     "scrollY": 45765,
+     "fps": 16,
+     "label": "CH 04 · The tree"
+    },
+    {
+     "step": 26,
+     "scrollY": 47596,
+     "fps": 15,
+     "label": "CH 04 · The tree"
+    },
+    {
+     "step": 27,
+     "scrollY": 49426,
+     "fps": 16,
+     "label": "CH 05 · Innovation, redundancy, evolution"
+    },
+    {
+     "step": 28,
+     "scrollY": 51257,
+     "fps": 18,
+     "label": "CH 05 · Innovation, redundancy, evolution"
+    },
+    {
+     "step": 29,
+     "scrollY": 53087,
+     "fps": 20,
+     "label": "CH 05 · Innovation, redundancy, evolution"
+    },
+    {
+     "step": 30,
+     "scrollY": 54918,
+     "fps": 19,
+     "label": "CH 05 · Innovation, redundancy, evolution"
+    },
+    {
+     "step": 31,
+     "scrollY": 56749,
+     "fps": 20,
+     "label": "CH 05 · Innovation, redundancy, evolution"
+    },
+    {
+     "step": 32,
+     "scrollY": 58579,
+     "fps": 20,
+     "label": "CH 05 · Innovation, redundancy, evolution"
+    },
+    {
+     "step": 33,
+     "scrollY": 60410,
+     "fps": 13,
+     "label": "CH 06 · Today"
+    },
+    {
+     "step": 34,
+     "scrollY": 62240,
+     "fps": 19,
+     "label": "CH 06 · Today"
+    },
+    {
+     "step": 35,
+     "scrollY": 64071,
+     "fps": 18,
+     "label": "CH 06 · Today"
+    },
+    {
+     "step": 36,
+     "scrollY": 65902,
+     "fps": 20,
+     "label": "CH 06 · Today"
+    },
+    {
+     "step": 37,
+     "scrollY": 67732,
+     "fps": 11,
+     "label": "CH 07 · Channel 1970"
+    },
+    {
+     "step": 38,
+     "scrollY": 69563,
+     "fps": 10,
+     "label": "CH 07 · Channel 1970"
+    },
+    {
+     "step": 39,
+     "scrollY": 71393,
+     "fps": 11,
+     "label": "CH 07 · Channel 1970"
+    },
+    {
+     "step": 40,
+     "scrollY": 73224,
+     "fps": 12,
+     "label": "CH 07 · Channel 1970"
+    }
+   ]
+  },
+  {
+   "viewport": "mobile",
+   "loadMs": 774,
+   "scrollHeight": 0,
+   "errors": [],
+   "warnings": [
+    "THREE.WARNING: Multiple instances of Three.js being imported."
+   ],
+   "failedRequests": [],
+   "rows": [
+    {
+     "step": 0,
+     "scrollY": 0,
+     "fps": 42,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 1,
+     "scrollY": 0,
+     "fps": 37,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 2,
+     "scrollY": 0,
+     "fps": 46,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 3,
+     "scrollY": 0,
+     "fps": 48,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 4,
+     "scrollY": 0,
+     "fps": 49,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 5,
+     "scrollY": 0,
+     "fps": 48,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 6,
+     "scrollY": 0,
+     "fps": 44,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 7,
+     "scrollY": 0,
+     "fps": 55,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 8,
+     "scrollY": 0,
+     "fps": 49,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 9,
+     "scrollY": 0,
+     "fps": 52,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 10,
+     "scrollY": 0,
+     "fps": 48,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 11,
+     "scrollY": 0,
+     "fps": 50,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 12,
+     "scrollY": 0,
+     "fps": 49,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 13,
+     "scrollY": 0,
+     "fps": 52,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 14,
+     "scrollY": 0,
+     "fps": 47,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 15,
+     "scrollY": 0,
+     "fps": 46,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 16,
+     "scrollY": 0,
+     "fps": 58,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 17,
+     "scrollY": 0,
+     "fps": 48,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 18,
+     "scrollY": 0,
+     "fps": 44,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 19,
+     "scrollY": 0,
+     "fps": 51,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 20,
+     "scrollY": 0,
+     "fps": 52,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 21,
+     "scrollY": 0,
+     "fps": 50,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 22,
+     "scrollY": 0,
+     "fps": 53,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 23,
+     "scrollY": 0,
+     "fps": 56,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 24,
+     "scrollY": 0,
+     "fps": 37,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 25,
+     "scrollY": 0,
+     "fps": 51,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 26,
+     "scrollY": 0,
+     "fps": 43,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 27,
+     "scrollY": 0,
+     "fps": 47,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 28,
+     "scrollY": 0,
+     "fps": 50,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 29,
+     "scrollY": 0,
+     "fps": 54,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 30,
+     "scrollY": 0,
+     "fps": 50,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 31,
+     "scrollY": 0,
+     "fps": 45,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 32,
+     "scrollY": 0,
+     "fps": 56,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 33,
+     "scrollY": 0,
+     "fps": 59,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 34,
+     "scrollY": 0,
+     "fps": 56,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 35,
+     "scrollY": 0,
+     "fps": 56,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 36,
+     "scrollY": 0,
+     "fps": 47,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 37,
+     "scrollY": 0,
+     "fps": 47,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 38,
+     "scrollY": 0,
+     "fps": 54,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 39,
+     "scrollY": 0,
+     "fps": 46,
+     "label": "CH 01 · The pulse"
+    },
+    {
+     "step": 40,
+     "scrollY": 0,
+     "fps": 54,
+     "label": "CH 01 · The pulse"
+    }
+   ]
+  }
+ ]
+}
