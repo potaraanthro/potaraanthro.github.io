@@ -3,7 +3,7 @@
 Run: Chrome 1440x900 and 390x844 (touch) against a local server, software GL (swiftshader), no GPU, 2 CPU cores. Frame rates below are therefore pessimistic. Re-measure on a real machine before any decision that depends on them.
 
 ## Sizes
-- `index.html`: **14.75 MB** (15,466,266 bytes). Under the 16 MB budget by 1.25 MB. (The file you attached, v19 variant, is 17.95 MB and over.)
+- `index.html`: **14.75 MB** (15,466,266 bytes). Under the 16 MB budget by 1.25 MB. (The separately packaged 17.95 MB copy attached in chat is not the baseline; decision: the live file is v19.)
 - Packed sub-pages: 12.09 MB of that, in 15 packs: world 1.96, train 1.81, tape 1.78, quest 1.48, svc 1.15, fra 0.83, mp4 0.79, bt_world 0.37, pass 0.34, viz 0.33, battle 0.32, bt_play 0.27, flip 0.27, bt_train 0.22, bt_charm 0.19 MB (base64 sizes).
 - Repo total about 69 MB: `play/` 19 MB (a separate copy of the game, partly duplicating `world`), `video/` 6.3 MB, `img/` 0.2 MB.
 - 30 inline base64 blobs over 20 KB.

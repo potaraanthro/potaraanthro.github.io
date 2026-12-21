@@ -2,7 +2,7 @@
 
 Scope and honesty note. Source: `index.html` (15.47 MB) and the 15 packed sub-pages inside it, unpacked and read for structure. Act 1 below was **played through and screenshotted** (qa/sheet-desktop.jpg). Acts 2 and 3 were **read from code only**; they sit behind the tape and a visitor choice, and the baseline QA run did not reach them. Every line of dialogue is NOT yet extracted: that is the first job of the next pass (see "Not yet extracted"). Nothing here has been changed in the code.
 
-Note: this baseline is the live repo (round 7 homepage with the Future Role Accelerator). The playbook calls the baseline "v19"; the file you attached (17.95 MB) is a different build. Confirm which is the spine.
+Decision (Yasin, 21 Dec): the live file IS v19. This repo's `index.html` is the baseline and the spine. The 17.95 MB file attached in chat is packaged differently (small shell, `window.__B64` payloads) and is kept in `reference/` on his PC only; it is not used here.
 
 ## How it works
 - One page, `main#journey`, a tall scroll track driving a fixed `#stage`. Desktop scrolls natively (wheel engine); phones use a touch scroll engine, so window scroll height is 0 on mobile.
